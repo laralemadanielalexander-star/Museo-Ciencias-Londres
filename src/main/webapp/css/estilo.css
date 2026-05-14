@@ -1,0 +1,206 @@
+@charset "UTF-8";
+
+/* ── 1. VARIABLES Y RESET ── */
+:root {
+  --azul:       #1a3a5c;
+  --azul-claro: #2d6ca2;
+  --dorado:     #e8a820;
+  --fondo:      #f4f7fb;
+  --texto:      #222;
+  --blanco:     #ffffff;
+  --gris:       #eaeef4;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Georgia, "Times New Roman", serif;
+  background-color: var(--fondo);
+  color: var(--texto);
+  line-height: 1.6;
+}
+
+/* ── 2. ENCABEZADO Y NAVEGACIÓN ── */
+header {
+  background-color: var(--azul);
+  color: var(--blanco);
+  text-align: center;
+  padding: 30px 20px 15px;
+}
+header h1 { font-size: 2.4em; letter-spacing: 2px; }
+header p { font-size: 1.1em; color: var(--dorado); margin-top: 6px; }
+
+nav { background-color: var(--azul-claro); position: sticky; top: 0; z-index: 1000; }
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 12px;
+}
+nav ul li a {
+  color: var(--blanco);
+  text-decoration: none;
+  padding: 8px 15px;
+  border-radius: 4px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+nav ul li a:hover { background-color: var(--dorado); color: var(--azul); }
+
+/* ── 3. CONTENIDO Y SECCIONES ── */
+main {
+  max-width: 960px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+section {
+  background: var(--blanco);
+  border-radius: 8px;
+  padding: 30px;
+  margin-bottom: 40px; 
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+section h2 {
+  color: var(--azul);
+  font-size: 1.6em;
+  border-bottom: 3px solid var(--dorado);
+  padding-bottom: 8px;
+  margin-bottom: 25px;
+}
+
+/* ── 4. TARJETAS DE INICIO ── */
+.tarjetas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  justify-content: center;
+  margin-top: 20px;
+}
+.tarjeta {
+  background-color: var(--gris);
+  border: 2px solid var(--azul-claro);
+  border-radius: 8px;
+  padding: 25px;
+  width: 280px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* ── 5. GALERÍA DE IMÁGENES ── */
+.galeria {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: 20px 0;
+}
+.galeria figure { width: 280px; text-align: center; }
+.galeria img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  border-radius: 6px;
+  border: 3px solid var(--azul-claro);
+}
+
+/* ── 6. TABLAS ── */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+}
+table th {
+  background-color: var(--azul);
+  color: white;
+  padding: 10px;
+  text-align: left;
+  border: 1px solid #ccc;
+}
+table td {
+  padding: 10px;
+  border: 1px solid #ccc;
+}
+table tr:nth-child(even) { background-color: #f9f9f9; }
+
+/* ── 7. EL NUEVO BOTÓN LLAMATIVO ── */
+.btn-calificacion {
+  background-color: #28a745; /* Verde éxito moderno */
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  font-size: 18px;
+  font-weight: bold;
+  border-radius: 50px; /* Bordes redondeados */
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: Arial, sans-serif;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  margin-top: 20px;
+}
+
+.btn-calificacion:hover {
+  background-color: #218838;
+  transform: translateY(-2px); /* Pequeña elevación */
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.btn-calificacion:active {
+  transform: translateY(0);
+}
+
+.btn-calificacion .check-icon {
+  background-color: rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+}
+
+/* ── 8. VIDEO Y MAPA ── */
+.contenedor-media {
+  text-align: center;
+  margin: 30px 0;
+  border: 3px solid var(--azul-claro);
+  border-radius: 8px;
+  overflow: hidden;
+}
+iframe { width: 100%; display: block; }
+
+/* ── 9. BOTONES AZULES (VER MÁS) ── */
+.btn-link {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: var(--azul-claro);
+  color: white;
+  text-decoration: none;
+  border-radius: 4px;
+  font-weight: bold;
+  margin: 5px;
+}
+.btn-link:hover { background-color: var(--dorado); color: var(--azul); }
+
+/* ── 10. PIE DE PÁGINA ── */
+footer {
+  background-color: var(--azul);
+  color: #ccd;
+  text-align: center;
+  padding: 30px;
+  margin-top: 50px;
+}
+footer a { color: var(--dorado); text-decoration: none; }
